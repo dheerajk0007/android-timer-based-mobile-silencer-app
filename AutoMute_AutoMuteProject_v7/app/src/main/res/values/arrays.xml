@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="mode_entries">
+        <item>SILENT</item>
+        <item>VIBRATE</item>
+        <item>NORMAL</item>
+    </string-array>
+</resources>

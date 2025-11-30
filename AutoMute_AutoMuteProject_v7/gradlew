@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+# Minimal gradlew placeholder - use Studio's wrapper after import
+echo "Use Android Studio's Gradle wrapper (File → Sync Project)."

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <EditText android:id="@+id/et_start_millis" android:hint="Start time (epoch ms)" android:inputType="number" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btn_pick_start" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pick start date/time"/>
+    <EditText android:id="@+id/et_end_millis" android:hint="End time (epoch ms)" android:inputType="number" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btn_pick_end" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pick end date/time"/>
+    <Spinner android:id="@+id/sp_mode" android:layout_width="match_parent" android:layout_height="wrap_content" android:entries="@array/mode_entries"/>
+    <Button android:id="@+id/btn_save_timer" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save Timer"/>
+</LinearLayout>
